@@ -1,0 +1,24 @@
+      <div class="sts-yearbar">
+        <label>Year
+          <select class="dash-select" id="fl-year" aria-label="Year for Flagship comparison">
+            <option value="">All years (notebook)</option>
+            <option value="2026">2026 (Q1–Q3)</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option><option value="2021">2021</option><option value="2020">2020</option><option value="2019">2019</option><option value="2018">2018</option><option value="2017">2017</option><option value="2016">2016</option>
+          </select>
+        </label>
+        <p class="sts-yearnote" data-draw="fl_counts">—</p>
+      </div>
+      <div class="sts-grid">
+        <div class="sts-card">
+          <h3>Flagship vs peers over time: quarters of R&amp;D funded</h3>
+          <p class="sts-cap">Median cash ÷ quarterly R&amp;D across company-quarters in each year, from the company-level master table. Hover for how many companies are behind each point; the shaded year is the one picked above.</p>
+          <div class="sts-legend"><span><i class="dot" style="background:#FF2D00"></i>Flagship</span><span><i class="dot" style="background:#E08F80"></i>Non-Flagship</span></div>
+          <div class="sts-chart" data-draw="fl_trend"></div>
+        </div>
+        <div class="sts-card">
+          <h3>Most Flagship companies are small, but more reach Large</h3>
+          <p class="sts-cap">Share of companies by public-float size: Small &lt; $250M, Mid $250M–$2B, Large ≥ $2B.</p>
+          <div class="sts-legend"><span><i style="background:#FF2D00"></i>Large</span><span><i style="background:#FF8A73"></i>Mid</span><span><i style="background:#FBD3CB"></i>Small</span></div>
+          <div class="sts-chart short" data-draw="fl_size"></div>
+          <p class="sts-take">Across all years, Flagship's Large share is about twice that of its peers and it has fewer Mid-sized companies. Single years can look different because the Flagship group is small.</p>
+        </div>
+      </div>

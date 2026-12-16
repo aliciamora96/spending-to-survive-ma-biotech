@@ -1,0 +1,41 @@
+      <div class="sts-exbar">
+        <label>Year <select class="dash-select" data-draw="ex_year" aria-label="Year"></select></label>
+        <span class="sts-seg" id="ex-group" role="group" aria-label="Flagship filter"><button data-v="All" aria-pressed="true">All</button><button data-v="Flagship" aria-pressed="false">Flagship</button><button data-v="Non-Flagship" aria-pressed="false">Non-Flagship</button></span>
+        <span class="sts-seg" id="ex-size" role="group" aria-label="Size filter"><button data-v="All" aria-pressed="true">All sizes</button><button data-v="Small" aria-pressed="false">Small</button><button data-v="Mid" aria-pressed="false">Mid</button><button data-v="Large" aria-pressed="false">Large</button></span>
+        <label class="sts-exco">Company <select class="dash-select" data-draw="ex_company" aria-label="Company"></select></label>
+      </div>
+      <p class="sts-cap">Built from the company-level master table (one row per company per fiscal year). Pick a company, or click one in the chart or the list below.</p>
+      <div class="sts-grid">
+        <div class="sts-card" id="card-ex-profile"><div data-draw="ex_profile"></div></div>
+        <div class="sts-card">
+          <h3>Runway over time vs the market</h3>
+          <p class="sts-cap">The company’s cash ÷ R&amp;D each fiscal year (red line), the median across all MA biotechs (dotted) and the 1-year line.</p>
+          <div class="sts-legend"><span><i style="background:#FF2D00"></i>This company</span><span><i style="background:#B9B1AE"></i>Market median</span></div>
+          <div class="sts-chart" data-draw="ex_trend"></div>
+        </div>
+        <div class="sts-card wide">
+          <h3>Cash vs R&amp;D, year by year</h3>
+          <p class="sts-cap">Unrestricted cash at fiscal year-end and full-year R&amp;D, US$ millions.</p>
+          <div class="sts-legend"><span><i style="background:#1C1918"></i>Cash</span><span><i style="background:#FF2D00"></i>R&amp;D</span></div>
+          <div class="sts-chart short" data-draw="ex_cashrd"></div>
+        </div>
+        <div class="sts-card wide">
+          <h3>Does size predict runway?</h3>
+          <p class="sts-cap">Each dot is a company in the selected year: public float (size) vs runway, both on log scales. Click a dot to open that company.</p>
+          <div class="sts-legend"><span><i class="dot" style="background:#FF2D00"></i>Flagship</span><span><i class="dot" style="background:#E08F80"></i>Non-Flagship</span></div>
+          <div class="sts-chart" data-draw="ex_scatter"></div>
+          <p class="sts-take" data-draw="ex_rho">—</p>
+        </div>
+        <div class="sts-card wide">
+          <h3>Watch list: companies short of one year of R&amp;D</h3>
+          <p class="sts-cap">Sorted from shortest runway. Uses the year, Flagship and size filters above.</p>
+          <div class="sts-tablewrap"><table class="sts-table" data-draw="ex_watch"></table></div>
+        </div>
+        <div class="sts-card wide sts-howto-card">
+          <h3>Read with care</h3>
+          <ul class="sts-howto">
+            <li><b>Cash only:</b> runway uses cash and cash equivalents, not marketable securities. Companies that hold most of their money in securities (for example Agios) look shorter than they are.</li>
+            <li><b>Source:</b> annual figures come from the notebook’s <code>company_year</code> view (10-K R&amp;D and fiscal year-end unrestricted cash, 2016–2025), matching Section 5.1. Quarterly figures come from the master table.</li>
+          </ul>
+        </div>
+      </div>

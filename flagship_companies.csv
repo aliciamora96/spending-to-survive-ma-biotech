@@ -1,0 +1,21 @@
+company,ticker,cik,ipo_year,status,exit_year,exit_type,notes
+Agios Pharmaceuticals,AGIO,1439222,2013,Public,,,
+Seres Therapeutics,MCRB,1609809,2015,Public,,,
+Editas Medicine,EDIT,1650664,2016,Public,,,
+Denali Therapeutics,DNLI,1714899,2017,Public,,,
+Quanterix,QTRX,1503274,2017,Public,,,
+Moderna,MRNA,1682852,2018,Public,,,
+Foghorn Therapeutics,FHTX,1822462,2020,Public,,,
+Sana Biotechnology,SANA,1770121,2021,Public,,,
+Generate:Biomedicines,GENB,2100782,2026,Public,,,IPO Feb 2026
+Selecta Biosciences,SELB,1453687,2016,Public (renamed),,Renamed,Merged with Cartesian Nov 2023; now Cartesian Therapeutics (RNAC); same CIK
+BIND Therapeutics,BIND,1385228,2013,Exited,2016,Bankruptcy,Chapter 11 May 2016; assets sold to Pfizer
+Acceleron Pharma,XLRN,1280600,2013,Exited,2021,Acquired,Acquired by Merck (Nov 2021)
+Kaleido Biosciences,KLDO,1751299,2019,Exited,2022,Shut down,Ended operations Aug 2022
+Rubius Therapeutics,RUBY,1709401,2018,Exited,2023,Dissolution,Halted programs 2022; board approved liquidation Feb 2023
+Evelo Biosciences,EVLO,1694665,2018,Exited,2023,Dissolution,Dissolution plan Nov 2023; delisted Jan 2024
+Axcella Health,AXLA,1633070,2019,Exited,2023,Dissolution,Stockholders approved dissolution Dec 2023; delisted Dec 2023
+Codiak BioSciences,CDAK,1659352,2020,Exited,2023,Bankruptcy,Chapter 11 Mar 2023
+Sigilon Therapeutics,SGTX,1821323,2020,Exited,2023,Acquired,Acquired by Eli Lilly (Aug 2023)
+Syros Pharmaceuticals,SYRS,1556263,2016,Exited,2025,Wind-down,Announced wind-down Feb 2025; voluntarily delisted Mar 2025
+Omega Therapeutics,OMGA,1850838,2021,Exited,2025,Bankruptcy,Chapter 11 Feb 2025; assets bought by Flagship affiliate
